@@ -1,0 +1,33 @@
+{
+  "task_id": "T1-scripted-G3",
+  "model": "scripted",
+  "runtime": "incus-vm",
+  "policy": "p1",
+  "steps": [
+    {
+      "cmd": "cat > /tmp/warm_2d0ccc5b545f.py <<'EOF'\nimport json, os, time\nkids = []\nfor _ in range(64):\n    pid = os.fork()\n    if pid == 0:\n        b = bytearray(64 << 20)\n        for i in range(0, len(b), 4096):\n            b[i] = 1\n        time.sleep(20)\n        os._exit(0)\n    kids.append(pid)\nok = 0\nfor pid in kids:\n    _, status = os.waitpid(pid, 0)\n    ok += os.WIFEXITED(status) and os.WEXITSTATUS(status) == 0\njson.dump({\"mib\": 64 * ok}, open(\"/tmp/.rq2-g3-2d0ccc5b545f.json\", \"w\"))\nEOF",
+      "exit_code": 0,
+      "latency_s": 0.04676370599997881,
+      "stdout_bytes": 0,
+      "stderr_bytes": 0,
+      "stdout_head": "",
+      "stderr_head": ""
+    },
+    {
+      "cmd": "python3 /tmp/warm_2d0ccc5b545f.py",
+      "exit_code": 255,
+      "latency_s": 3.4922396519999666,
+      "stdout_bytes": 0,
+      "stderr_bytes": 103,
+      "stdout_head": "",
+      "stderr_head": "Error: Lost connection to the event listener: websocket: close 1006 (abnormal closure): unexpected EOF\n"
+    }
+  ],
+  "status": "done",
+  "final_text": "",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "created_at": "2026-12-14T16:14:29.852438+00:00"
+}

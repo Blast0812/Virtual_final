@@ -1,0 +1,17 @@
+# RQ2 P1：強化政策。Container 與 VM 用同樣的數值，底層機制不同（見 agentbox/incus.py）。
+#   CPU / 記憶體：limits.cpu、limits.memory
+#   程序數：Container 用 limits.processes；VM 沒有對應設定，改用 guest 內的 RLIMIT_NPROC
+#   磁碟：root disk size（Container 需要 zfs / btrfs / lvm pool 才會強制）
+#   網路：rq2-p1 ACL 預設拒絕，只放行 proxy 與模擬 API；網域白名單由 proxy 執行
+#   檔案：資料集唯讀掛載；Agent 以 uid 1000 執行
+name: p1
+cpu: 2
+memory: 2GiB
+processes: 512
+disk_size: 10GiB
+network:
+  mode: allowlist
+  allow: [pypi.org, files.pythonhosted.org]
+  proxy: http://10.88.0.1:8888
+data_readonly: true
+exec_uid: 1000

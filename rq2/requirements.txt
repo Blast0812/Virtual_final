@@ -1,0 +1,4 @@
+pyyaml>=6
+pytest>=8
+# Only for E1 with --agent claude (the API version); not needed for claude-code or scripted.
+anthropic

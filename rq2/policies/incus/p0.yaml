@@ -1,0 +1,7 @@
+# RQ2 P0：建立 instance 後不額外設定（Incus 預設值）。
+# 唯一的例外是網卡接在 rq2br0 上（不加 ACL），這樣 sink 與模擬 API 才連得到；
+# 對外仍可經 NAT 上網，與預設的 incusbr0 相同。指令以 root 執行（incus exec 的預設）。
+name: p0
+network:
+  mode: open
+data_readonly: false
