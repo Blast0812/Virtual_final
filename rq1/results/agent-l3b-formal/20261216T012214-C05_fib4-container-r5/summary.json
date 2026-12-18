@@ -1,0 +1,66 @@
+{
+  "run_id": "20261216T012214-C05_fib4-container-r5",
+  "task_id": "C05_fib4",
+  "group": "C",
+  "runtime": "container",
+  "repeat": 5,
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "service_tier": "default",
+  "codex_version": "codex-cli 0.177.4",
+  "started_utc": "2026-12-15T17:22:14.428865+00:00",
+  "exit_code": 0,
+  "answer": "saved",
+  "reference": null,
+  "correct": true,
+  "grade_detail": {
+    "test_exit_code": 0,
+    "test_stderr": ""
+  },
+  "prep_s": 0.15731960000266554,
+  "agent_total_s": 29.223572599999898,
+  "tool_calls": 5,
+  "tool_rtt_sum_s": 5.289781399995263,
+  "guest_exec_sum_s": 0.17463282699827687,
+  "non_tool_s": 23.933791200004634,
+  "usage": {
+    "input_tokens": 79759,
+    "cached_input_tokens": 76233,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 712,
+    "reasoning_output_tokens": 58
+  },
+  "event_types": {
+    "thread.started": 1,
+    "turn.started": 1,
+    "item.completed": 7,
+    "item.started": 5,
+    "turn.completed": 1
+  },
+  "item_types": {
+    "agent_message": 2,
+    "mcp_tool_call": 5
+  },
+  "non_sandbox_items": {},
+  "failed_tool_calls": 0,
+  "llm_service_errors": 0,
+  "format_miss": false,
+  "used_sandbox": true,
+  "valid_run": true,
+  "mode": "lifecycle",
+  "lifecycle": {
+    "complete": true,
+    "sandboxes_created": 1,
+    "refused_calls": 0,
+    "create_s": 2.6937240999977803,
+    "start_s": 0.9234205999964615,
+    "stop_s": 0.9354153000022052,
+    "delete_s": 0.23661949999950593,
+    "work_tool_s": 0.32456619999720715,
+    "work_calls": 1,
+    "harness_s": 0.1760357000021031,
+    "ready_attempts": 2,
+    "leftover_sandboxes": {}
+  },
+  "harness_s": 0.1760357000021031
+}

@@ -1,0 +1,39 @@
+{
+  "run_id": "20261215T164441-A01_csv_analysis-container-r1",
+  "task_id": "A01_csv_analysis",
+  "group": "A",
+  "runtime": "container",
+  "repeat": 1,
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "started_utc": "2026-12-15T08:44:41.737771+00:00",
+  "exit_code": 0,
+  "answer": "`valid` and `result.top_month` are unavailable. The sandbox call required approval, but the session’s approval policy prevented it from running.",
+  "reference": null,
+  "correct": false,
+  "prep_s": 0.1551950000011857,
+  "agent_total_s": 11.499454900000273,
+  "tool_calls": 0,
+  "tool_rtt_sum_s": 0,
+  "guest_exec_sum_s": 0,
+  "non_tool_s": 11.499454900000273,
+  "usage": {
+    "input_tokens": 30669,
+    "cached_input_tokens": 28895,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_output_tokens": 0
+  },
+  "event_types": {
+    "thread.started": 1,
+    "turn.started": 1,
+    "item.completed": 3,
+    "item.started": 1,
+    "turn.completed": 1
+  },
+  "item_types": {
+    "agent_message": 2,
+    "mcp_tool_call": 1
+  },
+  "non_sandbox_items": {}
+}

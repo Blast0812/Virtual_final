@@ -1,0 +1,11 @@
+{
+  "id": "B04_statistics",
+  "group": "B",
+  "category": "descriptive statistics",
+  "setup_code": "import csv, random\nrng = random.Random(404)\nwith open('latency.csv', 'w', newline='') as f:\n    w = csv.writer(f)\n    w.writerow(['request_id', 'latency_ms'])\n    for i in range(6000):\n        w.writerow([i, '%.3f' % rng.lognormvariate(3.0, 0.6)])\n",
+  "prompt": "The file /workspace/latency.csv has columns request_id, latency_ms. Compute the median and the population standard deviation of latency_ms, each rounded to 3 decimals. Answer as `median,std`.",
+  "grader": {
+    "type": "exact_python",
+    "reference_code": "import csv, statistics\nx = [float(r['latency_ms']) for r in csv.DictReader(open('latency.csv'))]\nprint(f'{statistics.median(x):.3f},{statistics.pstdev(x):.3f}')\n"
+  }
+}

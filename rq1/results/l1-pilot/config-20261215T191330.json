@@ -1,0 +1,23 @@
+{
+ "args": {
+  "rounds": "1",
+  "repeats": "5",
+  "warmup": "3",
+  "seed": "2026",
+  "workloads": "noop,primes,nbody,binary_trees,json,csv_analysis,sqlite,file_io,compression",
+  "out": "C:\\Users\\User\\Desktop\\virtual\\results\\l1-pilot"
+ },
+ "workload_sha256": {
+  "noop": "4af083ffeed2be5ebc0f55ca9e6beb009ccdce998c3a6d604e976d5f221b134c",
+  "primes": "d79ee4b7cc976b57140cd941ca782843cb80a41cce91708f11567df67401f10d",
+  "nbody": "42e6f5cd581c674f62c247914a0e0fbddf615092c7f665d53b881363cccd1ded",
+  "binary_trees": "ba838506755ee5ca3f26c9698c9426b35ddbfe7399080069425b917abadaf739",
+  "json": "f13dc76c63b594707a3994a50213d19b225cda085491800d2cd74d6d663ad27e",
+  "csv_analysis": "e39a5d199a2c0e9f1c71ea4601481e1eef1ebbb1160e0745f3024b9326650e61",
+  "sqlite": "49384596788e618488da72ef799896b030e6f73e335e26f854f3c1477aedef6b",
+  "file_io": "96d44337994419824444f5d88e8749904fc5c31148128151cd31bf148a753ea4",
+  "compression": "2b49a357e24463443ce1e3b76efc21975fab32f4bd3638011fe1ba301c4849fd"
+ },
+ "controller": "Windows-11-10.0.26300-SP0",
+ "python": "3.13.7"
+}

@@ -1,0 +1,63 @@
+files: 3 | measured rows: 1620 | invalid rows: 0
+rounds: [np.int64(1), np.int64(2), np.int64(3)]
+    workload                  metric  vm_over_container  ratio_ci_low  ratio_ci_high  mannwhitney_p
+        noop               compute_s             0.9854        0.9357         1.0534         0.4941
+        noop            client_rtt_s             0.8094        0.6271         0.8887         0.0000
+        noop     per_call_overhead_s             0.8094        0.6283         0.8926         0.0000
+      primes               compute_s             0.9633        0.9251         0.9894         0.0000
+      primes            client_rtt_s             0.7550        0.6958         0.9065         0.0000
+      primes     per_call_overhead_s             0.6827        0.6135         0.8890         0.0000
+      primes host_cpu_over_guest_cpu             1.4067        1.3641         1.4192         0.0000
+     file_io               compute_s             0.9359        0.9103         0.9531         0.0001
+     file_io            client_rtt_s             0.9286        0.8990         0.9536         0.0000
+     file_io     per_call_overhead_s             0.8969        0.7516         0.9699         0.0000
+     file_io host_cpu_over_guest_cpu             1.3331        1.3260         1.3423         0.0000
+      sqlite               compute_s             1.0380        0.9971         1.0581         0.0152
+      sqlite            client_rtt_s             0.9231        0.8718         0.9614         0.0000
+      sqlite     per_call_overhead_s             0.8496        0.7257         0.9108         0.0000
+      sqlite host_cpu_over_guest_cpu             1.2991        1.2861         1.3094         0.0000
+ compression               compute_s             0.9585        0.9347         0.9790         0.0000
+ compression            client_rtt_s             0.9657        0.9327         0.9844         0.0000
+ compression     per_call_overhead_s             0.9741        0.9194         0.9965         0.0001
+ compression host_cpu_over_guest_cpu             1.1159        1.1120         1.1219         0.0000
+        json               compute_s             0.9389        0.9223         0.9692         0.0000
+        json            client_rtt_s             0.9344        0.8853         0.9548         0.0000
+        json     per_call_overhead_s             0.9092        0.7909         0.9908         0.0011
+        json host_cpu_over_guest_cpu             1.1668        1.1583         1.1720         0.0000
+       nbody               compute_s             0.9536        0.9424         0.9699         0.0000
+       nbody            client_rtt_s             0.9833        0.9525         1.0013         0.0008
+       nbody     per_call_overhead_s             1.1097        1.0170         1.1815         0.0186
+       nbody host_cpu_over_guest_cpu             1.1045        1.0999         1.1132         0.0000
+csv_analysis               compute_s             0.9722        0.9597         0.9844         0.0000
+csv_analysis            client_rtt_s             0.9689        0.9389         0.9947         0.0000
+csv_analysis     per_call_overhead_s             1.0384        0.8430         1.1504         0.6176
+csv_analysis host_cpu_over_guest_cpu             1.0935        1.0896         1.0953         0.0000
+binary_trees               compute_s             0.9590        0.9472         0.9727         0.0000
+binary_trees            client_rtt_s             0.9779        0.9543         0.9927         0.0001
+binary_trees     per_call_overhead_s             1.1800        1.0622         1.3255         0.0062
+binary_trees host_cpu_over_guest_cpu             1.0802        1.0782         1.0834         0.0000
+            count    50%    min    max
+runtime                               
+container  1843.0  493.8   40.1  710.7
+vm         1843.0  601.6  415.8  663.6
+per-round per-call overhead medians:
+ round                        1       2       3
+workload     runtime                          
+binary_trees container  0.1075  0.0960  0.1062
+             vm         0.1203  0.1257  0.1259
+compression  container  0.3989  0.3931  0.3847
+             vm         0.3801  0.3816  0.3824
+csv_analysis container  0.1304  0.1830  0.1449
+             vm         0.1500  0.1513  0.1496
+file_io      container  0.1887  0.1922  0.1868
+             vm         0.1729  0.1721  0.1685
+json         container  0.1595  0.1351  0.1432
+             vm         0.1328  0.1312  0.1332
+nbody        container  0.1066  0.1068  0.1200
+             vm         0.1208  0.1210  0.1209
+noop         container  0.1421  0.1921  0.1553
+             vm         0.1196  0.1236  0.1183
+primes       container  0.1886  0.1320  0.2048
+             vm         0.1227  0.1208  0.1209
+sqlite       container  0.2044  0.2102  0.1819
+             vm         0.1659  0.1673  0.1663

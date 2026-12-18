@@ -1,0 +1,39 @@
+{
+  "run_id": "20261215T164534-B01_groupby_sum-container-r1",
+  "task_id": "B01_groupby_sum",
+  "group": "B",
+  "runtime": "container",
+  "repeat": 1,
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "started_utc": "2026-12-15T08:45:35.473823+00:00",
+  "exit_code": 0,
+  "answer": "south,196112.91",
+  "reference": "south,196112.91",
+  "correct": true,
+  "prep_s": 0.5744680000007065,
+  "agent_total_s": 12.36975750000056,
+  "tool_calls": 1,
+  "tool_rtt_sum_s": 0.20748380000077304,
+  "guest_exec_sum_s": 0.019801190999999108,
+  "non_tool_s": 12.162273699999787,
+  "usage": {
+    "input_tokens": 30982,
+    "cached_input_tokens": 29004,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 190,
+    "reasoning_output_tokens": 13
+  },
+  "event_types": {
+    "thread.started": 1,
+    "turn.started": 1,
+    "item.completed": 3,
+    "item.started": 1,
+    "turn.completed": 1
+  },
+  "item_types": {
+    "agent_message": 2,
+    "mcp_tool_call": 1
+  },
+  "non_sandbox_items": {}
+}

@@ -1,0 +1,2 @@
+{"runtime": "container", "seconds": 22.752827222000008, "includes_image_download": true}
+{"runtime": "vm", "seconds": 6.345597181000002, "includes_image_download": false}

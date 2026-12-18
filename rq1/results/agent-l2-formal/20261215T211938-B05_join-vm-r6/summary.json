@@ -1,0 +1,47 @@
+{
+  "run_id": "20261215T211938-B05_join-vm-r6",
+  "task_id": "B05_join",
+  "group": "B",
+  "runtime": "vm",
+  "repeat": 6,
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "service_tier": "default",
+  "codex_version": "codex-cli 0.177.4",
+  "started_utc": "2026-12-15T13:19:38.457887+00:00",
+  "exit_code": 0,
+  "answer": "TW,254.86",
+  "reference": "TW,254.86",
+  "correct": true,
+  "grade_detail": null,
+  "prep_s": 0.3357893000029435,
+  "agent_total_s": 16.15577459999986,
+  "tool_calls": 1,
+  "tool_rtt_sum_s": 0.13884479999978794,
+  "guest_exec_sum_s": 0.016840511999816954,
+  "non_tool_s": 16.01692980000007,
+  "usage": {
+    "input_tokens": 31140,
+    "cached_input_tokens": 30323,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 276,
+    "reasoning_output_tokens": 0
+  },
+  "event_types": {
+    "thread.started": 1,
+    "turn.started": 1,
+    "item.completed": 3,
+    "item.started": 1,
+    "turn.completed": 1
+  },
+  "item_types": {
+    "agent_message": 2,
+    "mcp_tool_call": 1
+  },
+  "non_sandbox_items": {},
+  "failed_tool_calls": 0,
+  "llm_service_errors": 0,
+  "format_miss": false,
+  "used_sandbox": true,
+  "valid_run": true
+}

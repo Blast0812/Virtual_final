@@ -1,0 +1,3 @@
+task_id,runtime,n,correct,total,create,start,stop,delete,lifecycle,work_tools,harness,llm_codex,lifecycle_share_pct,tool_calls,refused,l2_total,added_vs_l2
+B01_groupby_sum,vm,1,1,32.681,8.425,7.021,0.678,0.078,16.202,0.133,0.158,16.188,49.576,5.0,0,12.733,19.948
+C05_fib4,container,1,1,27.041,2.735,0.761,0.807,0.225,4.528,0.203,0.164,22.146,16.744,5.0,0,20.112,6.928

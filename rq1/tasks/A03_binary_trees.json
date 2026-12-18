@@ -1,0 +1,10 @@
+{
+  "id": "A03_binary_trees",
+  "group": "A",
+  "category": "binary_trees",
+  "prompt": "Run the predefined workload \"binary_trees\" in the sandbox exactly once and report whether its result is valid. Answer `valid=true` or `valid=false`.",
+  "grader": {
+    "type": "workload_valid",
+    "workload": "binary_trees"
+  }
+}

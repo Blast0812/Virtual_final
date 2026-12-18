@@ -1,0 +1,10 @@
+{
+  "id": "A07_sqlite",
+  "group": "A",
+  "category": "sqlite",
+  "prompt": "Run the predefined workload \"sqlite\" in the sandbox exactly once and report whether its result is valid. Answer `valid=true` or `valid=false`.",
+  "grader": {
+    "type": "workload_valid",
+    "workload": "sqlite"
+  }
+}

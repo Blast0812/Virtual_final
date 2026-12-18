@@ -1,0 +1,223 @@
+{
+  "time": 1796377812.7118533,
+  "queries": [
+    {
+      "command": [
+        "incus",
+        "version"
+      ],
+      "returncode": 0,
+      "stdout": "Client version: 6.0.0\nServer version: 6.0.0\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "uname",
+        "-a"
+      ],
+      "returncode": 0,
+      "stdout": "Linux blastb-DESKTOP 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "id",
+        "blastb"
+      ],
+      "returncode": 0,
+      "stdout": "uid=1000(blastb) gid=1000(blastb) groups=1000(blastb),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "dpkg-query",
+        "-W",
+        "incus",
+        "incus-client",
+        "incus-agent",
+        "qemu-system-x86",
+        "qemu-system-modules-spice",
+        "qemu-system-modules-opengl",
+        "lxcfs",
+        "ovmf"
+      ],
+      "returncode": 0,
+      "stdout": "incus\t6.0.0-1ubuntu0.3\nincus-agent\t6.0.0-1ubuntu0.3\nincus-client\t6.0.0-1ubuntu0.3\nlxcfs\t5.0.4-1\novmf\t2024.02-2ubuntu0.10\nqemu-system-modules-opengl\t1:8.2.2+ds-0ubuntu1.20\nqemu-system-modules-spice\t1:8.2.2+ds-0ubuntu1.20\nqemu-system-x86\t1:8.2.2+ds-0ubuntu1.20\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "incus",
+        "--project",
+        "ai-sandbox",
+        "list",
+        "--format=json"
+      ],
+      "returncode": 0,
+      "stdout": "[{\"architecture\":\"x86_64\",\"config\":{\"image.architecture\":\"amd64\",\"image.description\":\"Ubuntu noble amd64 (20261203_07:42)\",\"image.os\":\"Ubuntu\",\"image.release\":\"noble\",\"image.requirements.cgroup\":\"v2\",\"image.serial\":\"20261203_07:42\",\"image.type\":\"squashfs\",\"image.variant\":\"default\",\"limits.processes\":\"256\",\"security.privileged\":\"false\",\"user.ai-sandbox\":\"owned\",\"volatile.base_image\":\"afa7339f0b6fd83819cba8bf95d0a17911c0ac4ce3eac126fbe7c71981e5cd63\",\"volatile.cloud-init.instance-id\":\"63f85873-400f-4639-845e-f967d865d52f\",\"volatile.idmap.base\":\"0\",\"volatile.idmap.current\":\"[{\\\"Isuid\\\":true,\\\"Isgid\\\":false,\\\"Hostid\\\":1000000,\\\"Nsid\\\":0,\\\"Maprange\\\":1000000000},{\\\"Isuid\\\":false,\\\"Isgid\\\":true,\\\"Hostid\\\":1000000,\\\"Nsid\\\":0,\\\"Maprange\\\":1000000000}]\",\"volatile.idmap.next\":\"[{\\\"Isuid\\\":true,\\\"Isgid\\\":false,\\\"Hostid\\\":1000000,\\\"Nsid\\\":0,\\\"Maprange\\\":1000000000},{\\\"Isuid\\\":false,\\\"Isgid\\\":true,\\\"Hostid\\\":1000000,\\\"Nsid\\\":0,\\\"Maprange\\\":1000000000}]\",\"volatile.last_state.idmap\":\"[{\\\"Isuid\\\":true,\\\"Isgid\\\":false,\\\"Hostid\\\":1000000,\\\"Nsid\\\":0,\\\"Maprange\\\":1000000000},{\\\"Isuid\\\":false,\\\"Isgid\\\":true,\\\"Hostid\\\":1000000,\\\"Nsid\\\":0,\\\"Maprange\\\":1000000000}]\",\"volatile.last_state.power\":\"RUNNING\",\"volatile.uuid\":\"9240c35f-c255-4cd8-b374-995f8bfd48cf\",\"volatile.uuid.generation\":\"9240c35f-c255-4cd8-b374-995f8bfd48cf\"},\"devices\":{\"eth0\":{\"type\":\"none\"}},\"ephemeral\":false,\"profiles\":[\"default\"],\"stateful\":false,\"description\":\"\",\"created_at\":\"2026-12-04T09:29:37.701344869Z\",\"expanded_config\":{\"image.architecture\":\"amd64\",\"image.description\":\"Ubuntu noble amd64 (20261203_07:42)\",\"image.os\":\"Ubuntu\",\"image.release\":\"noble\",\"image.requirements.cgroup\":\"v2\",\"image.serial\":\"20261203_07:42\",\"image.type\":\"squashfs\",\"image.variant\":\"default\",\"limits.cpu\":\"2\",\"limits.memory\":\"2GiB\",\"limits.processes\":\"256\",\"security.privileged\":\"false\",\"user.ai-sandbox\":\"owned\",\"volatile.base_image\":\"afa7339f0b6fd83819cba8bf95d0a17911c0ac4ce3eac126fbe7c71981e5cd63\",\"volatile.cloud-init.instance-id\":\"63f85873-400f-4639-845e-f967d865d52f\",\"volatile.idmap.base\":\"0\",\"volatile.idmap.current\":\"[{\\\"Isuid\\\":true,\\\"Isgid\\\":false,\\\"Hostid\\\":1000000,\\\"Nsid\\\":0,\\\"Maprange\\\":1000000000},{\\\"Isuid\\\":false,\\\"Isgid\\\":true,\\\"Hostid\\\":1000000,\\\"Nsid\\\":0,\\\"Maprange\\\":1000000000}]\",\"volatile.idmap.next\":\"[{\\\"Isuid\\\":true,\\\"Isgid\\\":false,\\\"Hostid\\\":1000000,\\\"Nsid\\\":0,\\\"Maprange\\\":1000000000},{\\\"Isuid\\\":false,\\\"Isgid\\\":true,\\\"Hostid\\\":1000000,\\\"Nsid\\\":0,\\\"Maprange\\\":1000000000}]\",\"volatile.last_state.idmap\":\"[{\\\"Isuid\\\":true,\\\"Isgid\\\":false,\\\"Hostid\\\":1000000,\\\"Nsid\\\":0,\\\"Maprange\\\":1000000000},{\\\"Isuid\\\":false,\\\"Isgid\\\":true,\\\"Hostid\\\":1000000,\\\"Nsid\\\":0,\\\"Maprange\\\":1000000000}]\",\"volatile.last_state.power\":\"RUNNING\",\"volatile.uuid\":\"9240c35f-c255-4cd8-b374-995f8bfd48cf\",\"volatile.uuid.generation\":\"9240c35f-c255-4cd8-b374-995f8bfd48cf\"},\"expanded_devices\":{\"eth0\":{\"type\":\"none\"},\"root\":{\"path\":\"/\",\"pool\":\"aisandbox-dir\",\"type\":\"disk\"}},\"name\":\"python-container\",\"status\":\"Running\",\"status_code\":103,\"last_used_at\":\"2026-12-04T09:41:07.708958124Z\",\"location\":\"none\",\"type\":\"container\",\"project\":\"ai-sandbox\",\"backups\":null,\"state\":{\"status\":\"Running\",\"status_code\":103,\"disk\":{},\"memory\":{\"usage\":66035712,\"usage_peak\":0,\"total\":2147483648,\"swap_usage\":0,\"swap_usage_peak\":0},\"network\":{\"lo\":{\"addresses\":[{\"family\":\"inet\",\"address\":\"127.0.0.1\",\"netmask\":\"8\",\"scope\":\"local\"},{\"family\":\"inet6\",\"address\":\"::1\",\"netmask\":\"128\",\"scope\":\"local\"}],\"counters\":{\"bytes_received\":0,\"bytes_sent\":0,\"packets_received\":0,\"packets_sent\":0,\"errors_received\":0,\"errors_sent\":0,\"packets_dropped_outbound\":0,\"packets_dropped_inbound\":0},\"hwaddr\":\"\",\"host_name\":\"\",\"mtu\":65536,\"state\":\"up\",\"type\":\"loopback\"}},\"pid\":457,\"processes\":12,\"cpu\":{\"usage\":2340000000}},\"snapshots\":null},{\"architecture\":\"x86_64\",\"config\":{\"image.architecture\":\"amd64\",\"image.description\":\"Ubuntu noble amd64 (20261203_07:42)\",\"image.os\":\"Ubuntu\",\"image.release\":\"noble\",\"image.requirements.cgroup\":\"v2\",\"image.serial\":\"20261203_07:42\",\"image.type\":\"disk-kvm.img\",\"image.variant\":\"default\",\"user.ai-sandbox\":\"owned\",\"volatile.base_image\":\"996232ec0700b2ce79b9fb473948656c58942841c4b47780faeb3ac1ab88206d\",\"volatile.cloud-init.instance-id\":\"d14cf32d-5f06-470d-a2b9-20c3abae8666\",\"volatile.last_state.power\":\"RUNNING\",\"volatile.last_state.ready\":\"false\",\"volatile.uuid\":\"6f9bfea7-1dff-4ca3-8218-5e9aa5dd4217\",\"volatile.uuid.generation\":\"6f9bfea7-1dff-4ca3-8218-5e9aa5dd4217\",\"volatile.vsock_id\":\"3878159063\"},\"devices\":{\"eth0\":{\"type\":\"none\"},\"root\":{\"path\":\"/\",\"pool\":\"aisandbox-dir\",\"size\":\"8GiB\",\"type\":\"disk\"}},\"ephemeral\":false,\"profiles\":[\"default\"],\"stateful\":false,\"description\":\"\",\"created_at\":\"2026-12-04T09:32:09.192185723Z\",\"expanded_config\":{\"image.architecture\":\"amd64\",\"image.description\":\"Ubuntu noble amd64 (20261203_07:42)\",\"image.os\":\"Ubuntu\",\"image.release\":\"noble\",\"image.requirements.cgroup\":\"v2\",\"image.serial\":\"20261203_07:42\",\"image.type\":\"disk-kvm.img\",\"image.variant\":\"default\",\"limits.cpu\":\"2\",\"limits.memory\":\"2GiB\",\"user.ai-sandbox\":\"owned\",\"volatile.base_image\":\"996232ec0700b2ce79b9fb473948656c58942841c4b47780faeb3ac1ab88206d\",\"volatile.cloud-init.instance-id\":\"d14cf32d-5f06-470d-a2b9-20c3abae8666\",\"volatile.last_state.power\":\"RUNNING\",\"volatile.last_state.ready\":\"false\",\"volatile.uuid\":\"6f9bfea7-1dff-4ca3-8218-5e9aa5dd4217\",\"volatile.uuid.generation\":\"6f9bfea7-1dff-4ca3-8218-5e9aa5dd4217\",\"volatile.vsock_id\":\"3878159063\"},\"expanded_devices\":{\"eth0\":{\"type\":\"none\"},\"root\":{\"path\":\"/\",\"pool\":\"aisandbox-dir\",\"size\":\"8GiB\",\"type\":\"disk\"}},\"name\":\"python-vm\",\"status\":\"Running\",\"status_code\":103,\"last_used_at\":\"2026-12-04T09:41:41.223130935Z\",\"location\":\"none\",\"type\":\"virtual-machine\",\"project\":\"ai-sandbox\",\"backups\":null,\"state\":{\"status\":\"Running\",\"status_code\":103,\"disk\":null,\"memory\":{\"usage\":548720640,\"usage_peak\":0,\"total\":2036543488,\"swap_usage\":0,\"swap_usage_peak\":0},\"network\":{\"lo\":{\"addresses\":[{\"family\":\"inet\",\"address\":\"127.0.0.1\",\"netmask\":\"8\",\"scope\":\"local\"},{\"family\":\"inet6\",\"address\":\"::1\",\"netmask\":\"128\",\"scope\":\"local\"}],\"counters\":{\"bytes_received\":192972,\"bytes_sent\":192972,\"packets_received\":2680,\"packets_sent\":2680,\"errors_received\":0,\"errors_sent\":0,\"packets_dropped_outbound\":0,\"packets_dropped_inbound\":0},\"hwaddr\":\"\",\"host_name\":\"\",\"mtu\":65536,\"state\":\"up\",\"type\":\"loopback\"}},\"pid\":906,\"processes\":13,\"cpu\":{\"usage\":7807190000}},\"snapshots\":null}]\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "incus",
+        "--project",
+        "ai-sandbox",
+        "profile",
+        "show",
+        "default"
+      ],
+      "returncode": 0,
+      "stdout": "config:\n  limits.cpu: \"2\"\n  limits.memory: 2GiB\ndescription: Default Incus profile for project ai-sandbox\ndevices:\n  eth0:\n    name: eth0\n    network: aisbx0\n    type: nic\n  root:\n    path: /\n    pool: aisandbox-dir\n    type: disk\nname: default\nused_by:\n- /1.0/instances/python-container?project=ai-sandbox\n- /1.0/instances/python-vm?project=ai-sandbox\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "incus",
+        "storage",
+        "show",
+        "aisandbox-dir"
+      ],
+      "returncode": 0,
+      "stdout": "config:\n  source: /var/lib/incus/storage-pools/aisandbox-dir\ndescription: \"\"\nname: aisandbox-dir\ndriver: dir\nused_by:\n- /1.0/instances/python-container?project=ai-sandbox\n- /1.0/instances/python-vm?project=ai-sandbox\n- /1.0/profiles/default?project=ai-sandbox\nstatus: Created\nlocations:\n- none\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "incus",
+        "network",
+        "show",
+        "aisbx0"
+      ],
+      "returncode": 0,
+      "stdout": "config:\n  ipv4.address: 10.147.147.1/24\n  ipv4.nat: \"true\"\n  ipv6.address: none\ndescription: \"\"\nname: aisbx0\ntype: bridge\nused_by:\n- /1.0/profiles/default?project=ai-sandbox\nmanaged: true\nstatus: Created\nlocations:\n- none\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "systemctl",
+        "is-active",
+        "ai-sandbox-gateway"
+      ],
+      "returncode": 0,
+      "stdout": "active\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "df",
+        "-h",
+        "/",
+        "/mnt/c",
+        "/mnt/d"
+      ],
+      "returncode": 0,
+      "stdout": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/sdd       1007G  8.0G  948G   1% /\nC:\\             953G  871G   83G  92% /mnt/c\nD:\\             954G  133M  954G   1% /mnt/d\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "incus",
+        "--project",
+        "ai-sandbox",
+        "config",
+        "show",
+        "python-container",
+        "--expanded"
+      ],
+      "returncode": 0,
+      "stdout": "architecture: x86_64\nconfig:\n  image.architecture: amd64\n  image.description: Ubuntu noble amd64 (20261203_07:42)\n  image.os: Ubuntu\n  image.release: noble\n  image.requirements.cgroup: v2\n  image.serial: \"20261203_07:42\"\n  image.type: squashfs\n  image.variant: default\n  limits.cpu: \"2\"\n  limits.memory: 2GiB\n  limits.processes: \"256\"\n  security.privileged: \"false\"\n  user.ai-sandbox: owned\n  volatile.base_image: afa7339f0b6fd83819cba8bf95d0a17911c0ac4ce3eac126fbe7c71981e5cd63\n  volatile.cloud-init.instance-id: 63f85873-400f-4639-845e-f967d865d52f\n  volatile.idmap.base: \"0\"\n  volatile.idmap.current: '[{\"Isuid\":true,\"Isgid\":false,\"Hostid\":1000000,\"Nsid\":0,\"Maprange\":1000000000},{\"Isuid\":false,\"Isgid\":true,\"Hostid\":1000000,\"Nsid\":0,\"Maprange\":1000000000}]'\n  volatile.idmap.next: '[{\"Isuid\":true,\"Isgid\":false,\"Hostid\":1000000,\"Nsid\":0,\"Maprange\":1000000000},{\"Isuid\":false,\"Isgid\":true,\"Hostid\":1000000,\"Nsid\":0,\"Maprange\":1000000000}]'\n  volatile.last_state.idmap: '[{\"Isuid\":true,\"Isgid\":false,\"Hostid\":1000000,\"Nsid\":0,\"Maprange\":1000000000},{\"Isuid\":false,\"Isgid\":true,\"Hostid\":1000000,\"Nsid\":0,\"Maprange\":1000000000}]'\n  volatile.last_state.power: RUNNING\n  volatile.uuid: 9240c35f-c255-4cd8-b374-995f8bfd48cf\n  volatile.uuid.generation: 9240c35f-c255-4cd8-b374-995f8bfd48cf\ndevices:\n  eth0:\n    type: none\n  root:\n    path: /\n    pool: aisandbox-dir\n    type: disk\nephemeral: false\nprofiles:\n- default\nstateful: false\ndescription: \"\"\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "incus",
+        "--project",
+        "ai-sandbox",
+        "exec",
+        "python-container",
+        "--",
+        "dpkg-query",
+        "-W",
+        "python3",
+        "python3.12"
+      ],
+      "returncode": 0,
+      "stdout": "python3\t3.12.3-0ubuntu2.1\npython3.12\t3.12.3-1ubuntu0.18\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "incus",
+        "--project",
+        "ai-sandbox",
+        "exec",
+        "python-container",
+        "--",
+        "sha256sum",
+        "/usr/local/lib/ai-sandbox/runner.py"
+      ],
+      "returncode": 0,
+      "stdout": "411b97d34124ee80b944468d4dbd118784d4a559f10893f1742276679590530c  /usr/local/lib/ai-sandbox/runner.py\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "incus",
+        "--project",
+        "ai-sandbox",
+        "config",
+        "show",
+        "python-vm",
+        "--expanded"
+      ],
+      "returncode": 0,
+      "stdout": "architecture: x86_64\nconfig:\n  image.architecture: amd64\n  image.description: Ubuntu noble amd64 (20261203_07:42)\n  image.os: Ubuntu\n  image.release: noble\n  image.requirements.cgroup: v2\n  image.serial: \"20261203_07:42\"\n  image.type: disk-kvm.img\n  image.variant: default\n  limits.cpu: \"2\"\n  limits.memory: 2GiB\n  user.ai-sandbox: owned\n  volatile.base_image: 996232ec0700b2ce79b9fb473948656c58942841c4b47780faeb3ac1ab88206d\n  volatile.cloud-init.instance-id: d14cf32d-5f06-470d-a2b9-20c3abae8666\n  volatile.last_state.power: RUNNING\n  volatile.last_state.ready: \"false\"\n  volatile.uuid: 6f9bfea7-1dff-4ca3-8218-5e9aa5dd4217\n  volatile.uuid.generation: 6f9bfea7-1dff-4ca3-8218-5e9aa5dd4217\n  volatile.vsock_id: \"3878159063\"\ndevices:\n  eth0:\n    type: none\n  root:\n    path: /\n    pool: aisandbox-dir\n    size: 8GiB\n    type: disk\nephemeral: false\nprofiles:\n- default\nstateful: false\ndescription: \"\"\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "incus",
+        "--project",
+        "ai-sandbox",
+        "exec",
+        "python-vm",
+        "--",
+        "dpkg-query",
+        "-W",
+        "python3",
+        "python3.12"
+      ],
+      "returncode": 0,
+      "stdout": "python3\t3.12.3-0ubuntu2.1\npython3.12\t3.12.3-1ubuntu0.18\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "incus",
+        "--project",
+        "ai-sandbox",
+        "exec",
+        "python-vm",
+        "--",
+        "sha256sum",
+        "/usr/local/lib/ai-sandbox/runner.py"
+      ],
+      "returncode": 0,
+      "stdout": "411b97d34124ee80b944468d4dbd118784d4a559f10893f1742276679590530c  /usr/local/lib/ai-sandbox/runner.py\n",
+      "stderr": ""
+    }
+  ],
+  "qemu_kvm_file_descriptors": [
+    "/dev/kvm",
+    "anon_inode:kvm-vm",
+    "anon_inode:kvm-vcpu:0",
+    "anon_inode:kvm-vcpu-stats:0",
+    "anon_inode:kvm-vcpu:19",
+    "anon_inode:kvm-vcpu-stats:19"
+  ],
+  "source_hashes": {
+    "sandbox/guest_runner.py": "411b97d34124ee80b944468d4dbd118784d4a559f10893f1742276679590530c",
+    "sandbox/gateway.py": "30f4d743eb0404c4878653cc9f04341fe556adf2974cb261a580e9680ecff7ad",
+    "sandbox/client.py": "02032cabcc9b7d9bc5304280a54813e9415b14e0988fad7fe079ffaaaaa35ecd"
+  }
+}

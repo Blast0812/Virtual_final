@@ -1,0 +1,1 @@
+FINAL_ANSWER: `valid` and `result.top_month` are unavailable. The sandbox call required approval, but the session’s approval policy prevented it from running.

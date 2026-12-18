@@ -1,0 +1,7 @@
+group,runtime,n_calls,rtt_med,guest_exec_med,overhead_med,host_over_guest_cpu_med,guest_mem_peak_mib_med,timeouts
+A,container,30,0.3003,0.1937,0.0966,1.1182,17.7539,0
+A,vm,30,0.3037,0.1957,0.112,1.414,17.957,0
+B,container,31,0.1293,0.0148,0.1118,,9.9648,0
+B,vm,30,0.1289,0.0144,0.1155,2.1334,9.9941,0
+C,container,57,0.1432,0.031,0.1064,1.3336,14.4492,4
+C,vm,48,0.1411,0.0305,0.109,1.9311,14.6797,1

@@ -1,0 +1,93 @@
+{
+ "runs": 180,
+ "valid_runs": 180,
+ "invalid_runs": [],
+ "correct_of_valid": 173,
+ "format_miss": 7,
+ "llm_service_errors": 0,
+ "tool_calls": 226,
+ "per_call_overhead_median_ci": {
+  "container": [
+   0.1073673395003425,
+   0.10292384443580431,
+   0.11167014458644643
+  ],
+  "vm": [
+   0.10987668100051451,
+   0.10846260450102818,
+   0.11549601700016865
+  ]
+ },
+ "sandbox_share_pct_median": {
+  "container": 1.0,
+  "vm": 1.01
+ },
+ "agent_total_median": {
+  "container": 14.56,
+  "vm": 14.89
+ },
+ "usage": {
+  "reads": 181,
+  "weekly_start": 41,
+  "weekly_end": 46,
+  "five_hour_points_used": 29,
+  "five_hour_resets": 1,
+  "minutes": 62.6
+ }
+}
+                                      n  correct  format_miss  total_med  total_p90  tool_med  non_tool_med  share_med_pct  calls_med  calls_min  calls_max  in_tok_med  out_tok_med
+task_id                   runtime                                                                                                                                                   
+A01_primes                container  10       10            0      10.42      11.30      0.20         10.23           1.91        1.0          1          1     30737.0         89.5
+                          vm         10        8            2      10.93      15.00      0.19         10.73           1.69        1.0          1          1     30743.0         90.5
+A03_binary_trees          container  10        9            1      10.15      13.72      0.84          9.30           8.30        1.0          1          1     30781.0         91.0
+                          vm         10        8            2      12.05      14.45      0.83         11.22           6.91        1.0          1          1     30789.5         95.5
+A06_file_io               container  10        9            1      10.07      15.43      0.30          9.77           2.84        1.0          1          1     30875.0         89.5
+                          vm         10        9            1      10.52      13.12      0.30         10.23           3.02        1.0          1          1     30867.0         84.0
+B01_groupby_sum           container  10       10            0      13.11      18.09      0.13         12.97           0.95        1.0          1          1     30992.5        181.0
+                          vm         10       10            0      12.73      17.76      0.13         12.60           0.94        1.0          1          1     30993.5        181.0
+B05_join                  container  10       10            0      14.79      20.81      0.13         14.66           0.90        1.0          1          2     31146.5        282.0
+                          vm         10       10            0      14.94      17.37      0.14         14.80           0.90        1.0          1          1     31149.0        283.5
+B06_missing_trend         container  10       10            0      14.01      16.59      0.13         13.88           0.93        1.0          1          1     31068.5        208.0
+                          vm         10       10            0      13.21      16.39      0.12         13.11           0.87        1.0          1          1     31070.5        212.5
+C03_prime_fib             container  10       10            0      51.09     111.49      0.34         50.75           0.72        2.5          1          7     51144.5       1796.0
+                          vm         10       10            0      37.89      74.45      0.21         37.67           0.54        1.5          1          5     38403.0       1411.5
+C04_separate_paren_groups container  10       10            0      18.05      24.04      0.15         17.87           0.84        1.0          1          2     31646.0        471.5
+                          vm         10       10            0      18.64      34.92      0.15         18.49           0.80        1.0          1          2     31640.0        488.0
+C05_fib4                  container  10       10            0      20.11      25.50      0.17         19.95           0.91        1.0          1          2     31769.0        443.5
+                          vm         10       10            0      18.32      28.67      0.18         18.19           0.95        1.0          1          2     31765.5        450.0
+                  task_id         metric  vm_over_container  ci_low  ci_high  mannwhitney_p
+               A01_primes  agent_total_s              1.049   0.936    1.414          0.307
+               A01_primes tool_rtt_sum_s              0.946   0.874    1.037          0.089
+               A01_primes     non_tool_s              1.049   0.934    1.434          0.307
+         A03_binary_trees  agent_total_s              1.187   0.933    1.424          0.241
+         A03_binary_trees tool_rtt_sum_s              1.000   0.960    1.064          0.571
+         A03_binary_trees     non_tool_s              1.206   0.915    1.447          0.241
+              A06_file_io  agent_total_s              1.045   0.721    1.204          0.970
+              A06_file_io tool_rtt_sum_s              1.011   0.839    1.219          0.791
+              A06_file_io     non_tool_s              1.048   0.722    1.199          0.970
+          B01_groupby_sum  agent_total_s              0.971   0.796    1.301          0.734
+          B01_groupby_sum tool_rtt_sum_s              0.962   0.822    1.145          0.734
+          B01_groupby_sum     non_tool_s              0.972   0.791    1.321          0.734
+                 B05_join  agent_total_s              1.010   0.838    1.210          0.910
+                 B05_join tool_rtt_sum_s              1.067   0.899    1.117          0.678
+                 B05_join     non_tool_s              1.010   0.826    1.223          0.910
+        B06_missing_trend  agent_total_s              0.943   0.822    1.159          0.571
+        B06_missing_trend tool_rtt_sum_s              0.924   0.813    1.038          0.140
+        B06_missing_trend     non_tool_s              0.944   0.818    1.161          0.571
+            C03_prime_fib  agent_total_s              0.742   0.417    1.373          0.273
+            C03_prime_fib tool_rtt_sum_s              0.609   0.020    2.039          0.212
+            C03_prime_fib     non_tool_s              0.742   0.463    1.374          0.273
+C04_separate_paren_groups  agent_total_s              1.032   0.763    1.254          0.970
+C04_separate_paren_groups tool_rtt_sum_s              0.983   0.767    1.831          0.910
+C04_separate_paren_groups     non_tool_s              1.034   0.778    1.511          0.970
+                 C05_fib4  agent_total_s              0.911   0.737    1.383          0.571
+                 C05_fib4 tool_rtt_sum_s              1.024   0.795    1.524          0.970
+                 C05_fib4     non_tool_s              0.911   0.736    1.380          0.571
+                 n_calls  rtt_med  guest_exec_med  overhead_med  host_over_guest_cpu_med  guest_mem_peak_mib_med  timeouts
+group runtime                                                                                                             
+A     container       30    0.300           0.194         0.097                    1.118                  17.754         0
+      vm              30    0.304           0.196         0.112                    1.414                  17.957         0
+B     container       31    0.129           0.015         0.112                      NaN                   9.965         0
+      vm              30    0.129           0.014         0.115                    2.133                   9.994         0
+C     container       57    0.143           0.031         0.106                    1.334                  14.449         4
+      vm              48    0.141           0.030         0.109                    1.931                  14.680         1

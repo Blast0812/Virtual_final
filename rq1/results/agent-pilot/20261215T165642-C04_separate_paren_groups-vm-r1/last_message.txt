@@ -1,0 +1,1 @@
+FINAL_ANSWER: Please paste the Python function stub and describe its expected behavior. The sandbox is empty.

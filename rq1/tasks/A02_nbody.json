@@ -1,0 +1,10 @@
+{
+  "id": "A02_nbody",
+  "group": "A",
+  "category": "nbody",
+  "prompt": "Run the predefined workload \"nbody\" in the sandbox exactly once and report whether its result is valid. Answer `valid=true` or `valid=false`.",
+  "grader": {
+    "type": "workload_valid",
+    "workload": "nbody"
+  }
+}

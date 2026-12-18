@@ -1,0 +1,11 @@
+{
+  "id": "B06_missing_trend",
+  "group": "B",
+  "category": "missing-value cleaning and monthly trend",
+  "setup_code": "import csv, datetime, random\nrng = random.Random(606)\nstart = datetime.date(2025, 1, 1)\nwith open('daily_sales.csv', 'w', newline='') as f:\n    w = csv.writer(f)\n    w.writerow(['date', 'store', 'amount'])\n    for d in range(365):\n        for store in ('A', 'B', 'C'):\n            amount = '' if rng.random() < 0.07 else '%.2f' % rng.uniform(100, 1000 + 3 * d)\n            w.writerow([(start + datetime.timedelta(days=d)).isoformat(), store, amount])\n",
+  "prompt": "/workspace/daily_sales.csv has columns date (YYYY-MM-DD), store, amount; some amount values are empty. How many rows have an empty amount? Ignoring those rows, which month (YYYY-MM) has the highest total amount? Answer as `YYYY-MM,missing_count`.",
+  "grader": {
+    "type": "exact_python",
+    "reference_code": "import csv\nmissing, t = 0, {}\nfor r in csv.DictReader(open('daily_sales.csv')):\n    if not r['amount'].strip():\n        missing += 1\n        continue\n    t[r['date'][:7]] = t.get(r['date'][:7], 0.0) + float(r['amount'])\nprint(f'{max(t, key=t.get)},{missing}')\n"
+  }
+}

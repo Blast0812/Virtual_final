@@ -1,0 +1,10 @@
+{
+  "id": "A08_compression",
+  "group": "A",
+  "category": "compression",
+  "prompt": "Run the predefined workload \"compression\" in the sandbox exactly once and report whether its result is valid. Answer `valid=true` or `valid=false`.",
+  "grader": {
+    "type": "workload_valid",
+    "workload": "compression"
+  }
+}

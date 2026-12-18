@@ -1,0 +1,21 @@
+{
+ "rounds": 3,
+ "warmup": 0,
+ "levels": "1",
+ "runtimes": "container,vm",
+ "variant": "base",
+ "seed": 2032,
+ "out": "/mnt/c/Users/User/Desktop/virtual/results/l3/l3a",
+ "stamp": "20261216T002700",
+ "settle_s": 10,
+ "golden": {
+  "container": "l3-golden-container",
+  "vm": "l3-golden-vm"
+ },
+ "base": {
+  "container": "39a353ac5c84",
+  "vm": "5b79e51553ec"
+ },
+ "kernel": "6.18.58.1-microsoft-standard-WSL2",
+ "incus": "Client version: 6.0.0\nServer version: 6.0.0"
+}

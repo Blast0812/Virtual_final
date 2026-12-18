@@ -1,0 +1,181 @@
+﻿[1/90] A06_file_io vm r1 (5h 18%, week 39%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 9.626348000001599, "tool_calls": 1, "tool_rtt_sum_s": 0.3690999999998894, "non_sandbox_items": {} }
+[2/90] A03_binary_trees container r1 (5h 18%, week 39%)
+   "valid_run": true, "exit_code": 0, "answer": null, "correct": false, "agent_total_s": 12.93393229999856, "tool_calls": 1, "tool_rtt_sum_s": 0.8664170000010927, "non_sandbox_items": {} }
+[3/90] A01_primes container r1 (5h 19%, week 39%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 9.948937500001193, "tool_calls": 1, "tool_rtt_sum_s": 0.2110203999982332, "non_sandbox_items": {} }
+[4/90] A01_primes vm r1 (5h 19%, week 39%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 11.448806299998978, "tool_calls": 1, "tool_rtt_sum_s": 0.18806129999939003, "non_sandbox_items": {} }
+[5/90] C03_prime_fib vm r1 (5h 19%, week 39%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 33.38792509999985, "tool_calls": 2, "tool_rtt_sum_s": 0.3234910999999556, "non_sandbox_items": {} }
+[6/90] A06_file_io container r1 (5h 19%, week 39%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 9.755206800000451, "tool_calls": 1, "tool_rtt_sum_s": 0.39399049999701674, "non_sandbox_items": {} }
+[7/90] B06_missing_trend vm r1 (5h 19%, week 39%)
+   "valid_run": true, "exit_code": 0, "answer": "2025-12,86", "correct": true, "agent_total_s": 16.81713310000123, "tool_calls": 1, "tool_rtt_sum_s": 0.132873099999415, "non_sandbox_items": {} }
+[8/90] B01_groupby_sum vm r1 (5h 19%, week 39%)
+   "valid_run": true, "exit_code": 0, "answer": "south,196112.91", "correct": true, "agent_total_s": 13.10713030000261, "tool_calls": 1, "tool_rtt_sum_s": 0.1520005000020319, "non_sandbox_items": {} }
+[9/90] C05_fib4 container r1 (5h 19%, week 39%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 18.452459300002374, "tool_calls": 1, "tool_rtt_sum_s": 0.16845000000103028, "non_sandbox_items": {} }
+[10/90] B01_groupby_sum container r1 (5h 19%, week 39%)
+   "valid_run": true, "exit_code": 0, "answer": "south,196112.91", "correct": true, "agent_total_s": 18.243356800001493, "tool_calls": 1, "tool_rtt_sum_s": 0.1314793000019563, "non_sandbox_items": {} }
+[11/90] B05_join container r1 (5h 19%, week 39%)
+   "valid_run": true, "exit_code": 0, "answer": "TW,254.86", "correct": true, "agent_total_s": 374.36656389999916, "tool_calls": 1, "tool_rtt_sum_s": 0.15834929999982705, "non_sandbox_items": {} }
+[12/90] C03_prime_fib container r1 (5h 20%, week 39%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 37.03065699999934, "tool_calls": 1, "tool_rtt_sum_s": 0.13633699999991222, "non_sandbox_items": {} }
+[13/90] B05_join vm r1 (5h 20%, week 39%)
+   "valid_run": true, "exit_code": 0, "answer": "TW,254.86", "correct": true, "agent_total_s": 21.038773799999035, "tool_calls": 1, "tool_rtt_sum_s": 0.1443394999987504, "non_sandbox_items": {} }
+[14/90] C04_separate_paren_groups vm r1 (5h 20%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 18.864767400002165, "tool_calls": 1, "tool_rtt_sum_s": 0.13478179999947315, "non_sandbox_items": {} }
+[15/90] C04_separate_paren_groups container r1 (5h 20%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 25.73486700000285, "tool_calls": 2, "tool_rtt_sum_s": 0.24687710000216612, "non_sandbox_items": {} }
+[16/90] C05_fib4 vm r1 (5h 20%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 18.834111099997244, "tool_calls": 1, "tool_rtt_sum_s": 0.17948249999972177, "non_sandbox_items": {} }
+[17/90] B06_missing_trend container r1 (5h 21%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "2025-12,86", "correct": true, "agent_total_s": 11.74067339999965, "tool_calls": 1, "tool_rtt_sum_s": 0.13748869999835733, "non_sandbox_items": {} }
+[18/90] A03_binary_trees vm r1 (5h 21%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 10.464343100000406, "tool_calls": 1, "tool_rtt_sum_s": 0.9526557000026514, "non_sandbox_items": {} }
+[19/90] A01_primes vm r2 (5h 21%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": null, "correct": false, "agent_total_s": 9.956979200000205, "tool_calls": 1, "tool_rtt_sum_s": 0.1874361999980465, "non_sandbox_items": {} }
+[20/90] C03_prime_fib vm r2 (5h 21%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 35.00631209999847, "tool_calls": 1, "tool_rtt_sum_s": 0.1654713999996602, "non_sandbox_items": {} }
+[21/90] A06_file_io container r2 (5h 21%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 35.01782589999857, "tool_calls": 1, "tool_rtt_sum_s": 0.31770130000222707, "non_sandbox_items": {} }
+[22/90] B05_join container r2 (5h 21%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "TW,254.86", "correct": true, "agent_total_s": 15.620060100001865, "tool_calls": 1, "tool_rtt_sum_s": 0.13522260000172537, "non_sandbox_items": {} }
+[23/90] C05_fib4 container r2 (5h 21%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 16.798015200001828, "tool_calls": 1, "tool_rtt_sum_s": 0.1796336000006704, "non_sandbox_items": {} }
+[24/90] B06_missing_trend vm r2 (5h 21%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "2025-12,86", "correct": true, "agent_total_s": 14.329282700000476, "tool_calls": 1, "tool_rtt_sum_s": 0.11484370000107447, "non_sandbox_items": {} }
+[25/90] A03_binary_trees container r2 (5h 22%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 10.475420299997495, "tool_calls": 1, "tool_rtt_sum_s": 0.8541151999997965, "non_sandbox_items": {} }
+[26/90] B01_groupby_sum container r2 (5h 22%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "south,196112.91", "correct": true, "agent_total_s": 12.777385600002162, "tool_calls": 1, "tool_rtt_sum_s": 0.15483010000025388, "non_sandbox_items": {} }
+[27/90] C04_separate_paren_groups vm r2 (5h 22%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 28.083705500001088, "tool_calls": 2, "tool_rtt_sum_s": 0.3151152999998885, "non_sandbox_items": {} }
+[28/90] A06_file_io vm r2 (5h 22%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 10.626291500000661, "tool_calls": 1, "tool_rtt_sum_s": 0.32155860000057146, "non_sandbox_items": {} }
+[29/90] C03_prime_fib container r2 (5h 22%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 49.58974350000062, "tool_calls": 2, "tool_rtt_sum_s": 0.2963749000009557, "non_sandbox_items": {} }
+[30/90] C04_separate_paren_groups container r2 (5h 23%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 19.404428599998937, "tool_calls": 1, "tool_rtt_sum_s": 0.1775290000005043, "non_sandbox_items": {} }
+[31/90] B06_missing_trend container r2 (5h 23%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "2025-12,86", "correct": true, "agent_total_s": 11.978145400000358, "tool_calls": 1, "tool_rtt_sum_s": 0.12926449999940814, "non_sandbox_items": {} }
+[32/90] A01_primes container r2 (5h 23%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 10.867570699996577, "tool_calls": 1, "tool_rtt_sum_s": 0.19635209999978542, "non_sandbox_items": {} }
+[33/90] B01_groupby_sum vm r2 (5h 23%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "south,196112.91", "correct": true, "agent_total_s": 11.43423189999885, "tool_calls": 1, "tool_rtt_sum_s": 0.14691540000058012, "non_sandbox_items": {} }
+[34/90] C05_fib4 vm r2 (5h 23%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 23.45996069999819, "tool_calls": 2, "tool_rtt_sum_s": 0.31254579999585985, "non_sandbox_items": {} }
+[35/90] B05_join vm r2 (5h 23%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "TW,254.86", "correct": true, "agent_total_s": 13.87665570000172, "tool_calls": 1, "tool_rtt_sum_s": 0.14107050000166055, "non_sandbox_items": {} }
+[36/90] A03_binary_trees vm r2 (5h 23%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 12.851081699998758, "tool_calls": 1, "tool_rtt_sum_s": 0.8583852000010666, "non_sandbox_items": {} }
+[37/90] B06_missing_trend vm r3 (5h 24%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "2025-12,86", "correct": true, "agent_total_s": 12.21740950000094, "tool_calls": 1, "tool_rtt_sum_s": 0.14009749999968335, "non_sandbox_items": {} }
+[38/90] B01_groupby_sum container r3 (5h 24%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "south,196112.91", "correct": true, "agent_total_s": 12.90633500000331, "tool_calls": 1, "tool_rtt_sum_s": 0.14723489999960293, "non_sandbox_items": {} }
+[39/90] A01_primes vm r3 (5h 24%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 9.389486500000203, "tool_calls": 1, "tool_rtt_sum_s": 0.2063058000021556, "non_sandbox_items": {} }
+[40/90] B05_join container r3 (5h 24%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "TW,254.86", "correct": true, "agent_total_s": 13.134108400001423, "tool_calls": 1, "tool_rtt_sum_s": 0.16613959999813233, "non_sandbox_items": {} }
+[41/90] C03_prime_fib vm r3 (5h 24%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 55.37317209999674, "tool_calls": 3, "tool_rtt_sum_s": 0.404349500004173, "non_sandbox_items": {} }
+[42/90] A03_binary_trees vm r3 (5h 24%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 9.11419549999846, "tool_calls": 1, "tool_rtt_sum_s": 0.8671852000006766, "non_sandbox_items": {} }
+[43/90] C03_prime_fib container r3 (5h 25%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 128.2260814000001, "tool_calls": 7, "tool_rtt_sum_s": 19.784303499996895, "non_sandbox_items": {} }
+[44/90] A06_file_io vm r3 (5h 25%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 9.976733499999682, "tool_calls": 1, "tool_rtt_sum_s": 0.3209839999981341, "non_sandbox_items": {} }
+[45/90] A01_primes container r3 (5h 26%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 10.819304600001487, "tool_calls": 1, "tool_rtt_sum_s": 0.19881359999999404, "non_sandbox_items": {} }
+[46/90] C04_separate_paren_groups container r3 (5h 26%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 17.57614829999875, "tool_calls": 1, "tool_rtt_sum_s": 0.14174150000326335, "non_sandbox_items": {} }
+[47/90] C04_separate_paren_groups vm r3 (5h 26%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 20.9557206999998, "tool_calls": 1, "tool_rtt_sum_s": 0.14473179999913555, "non_sandbox_items": {} }
+[48/90] C05_fib4 vm r3 (5h 26%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 18.879069199996593, "tool_calls": 1, "tool_rtt_sum_s": 0.1759292999995523, "non_sandbox_items": {} }
+[49/90] C05_fib4 container r3 (5h 26%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 17.934234699998342, "tool_calls": 1, "tool_rtt_sum_s": 0.18923219999851426, "non_sandbox_items": {} }
+[50/90] B01_groupby_sum vm r3 (5h 26%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "south,196112.91", "correct": true, "agent_total_s": 11.497111500000756, "tool_calls": 1, "tool_rtt_sum_s": 0.13182819999929052, "non_sandbox_items": {} }
+[51/90] A06_file_io container r3 (5h 26%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 10.227384300000267, "tool_calls": 1, "tool_rtt_sum_s": 0.3516321999995853, "non_sandbox_items": {} }
+[52/90] B05_join vm r3 (5h 26%, week 40%)
+   "valid_run": true, "exit_code": 0, "answer": "TW,254.86", "correct": true, "agent_total_s": 12.630185099998926, "tool_calls": 1, "tool_rtt_sum_s": 0.12236730000222451, "non_sandbox_items": {} }
+[53/90] A03_binary_trees container r3 (5h 26%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 9.946843899997475, "tool_calls": 1, "tool_rtt_sum_s": 0.7890494000021135, "non_sandbox_items": {} }
+[54/90] B06_missing_trend container r3 (5h 27%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "2025-12,86", "correct": true, "agent_total_s": 11.51674389999971, "tool_calls": 1, "tool_rtt_sum_s": 0.12147439999898779, "non_sandbox_items": {} }
+[55/90] B06_missing_trend vm r4 (5h 27%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "2025-12,86", "correct": true, "agent_total_s": 13.957232500000828, "tool_calls": 1, "tool_rtt_sum_s": 0.11411329999828013, "non_sandbox_items": {} }
+[56/90] C05_fib4 vm r4 (5h 27%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 26.5222784999969, "tool_calls": 2, "tool_rtt_sum_s": 0.4466130000037083, "non_sandbox_items": {} }
+[57/90] A03_binary_trees container r4 (5h 27%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 10.740828799996962, "tool_calls": 1, "tool_rtt_sum_s": 0.8019745999990846, "non_sandbox_items": {} }
+[58/90] B06_missing_trend container r4 (5h 27%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "2025-12,86", "correct": true, "agent_total_s": 12.486728500000027, "tool_calls": 1, "tool_rtt_sum_s": 0.12354499999855761, "non_sandbox_items": {} }
+[59/90] A06_file_io vm r4 (5h 27%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 10.081503000001248, "tool_calls": 1, "tool_rtt_sum_s": 0.31854759999987436, "non_sandbox_items": {} }
+[60/90] A01_primes vm r4 (5h 27%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 10.433671199996752, "tool_calls": 1, "tool_rtt_sum_s": 0.18672679999872344, "non_sandbox_items": {} }
+[61/90] C03_prime_fib container r4 (5h 27%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 90.7222127999994, "tool_calls": 3, "tool_rtt_sum_s": 9.871330699999817, "non_sandbox_items": {} }
+[62/90] A01_primes container r4 (5h 28%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 19.26489550000042, "tool_calls": 1, "tool_rtt_sum_s": 0.18943289999879198, "non_sandbox_items": {} }
+[63/90] C05_fib4 container r4 (5h 28%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 24.473007500000676, "tool_calls": 2, "tool_rtt_sum_s": 0.314300900001399, "non_sandbox_items": {} }
+[64/90] B01_groupby_sum vm r4 (5h 29%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "south,196112.91", "correct": true, "agent_total_s": 12.060902199998964, "tool_calls": 1, "tool_rtt_sum_s": 0.11170329999731621, "non_sandbox_items": {} }
+[65/90] B05_join vm r4 (5h 29%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "TW,254.86", "correct": true, "agent_total_s": 13.998902600000292, "tool_calls": 1, "tool_rtt_sum_s": 0.13791019999916898, "non_sandbox_items": {} }
+[66/90] C04_separate_paren_groups container r4 (5h 29%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 17.08604909999849, "tool_calls": 1, "tool_rtt_sum_s": 0.15350409999882686, "non_sandbox_items": {} }
+[67/90] A06_file_io container r4 (5h 29%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 9.328152899997804, "tool_calls": 1, "tool_rtt_sum_s": 0.3967197000019951, "non_sandbox_items": {} }
+[68/90] B05_join container r4 (5h 29%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "TW,254.86", "correct": true, "agent_total_s": 13.656604400002834, "tool_calls": 1, "tool_rtt_sum_s": 0.15620339999804855, "non_sandbox_items": {} }
+[69/90] B01_groupby_sum container r4 (5h 29%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "south,196112.91", "correct": true, "agent_total_s": 18.57208190000165, "tool_calls": 1, "tool_rtt_sum_s": 0.13422500000160653, "non_sandbox_items": {} }
+[70/90] C04_separate_paren_groups vm r4 (5h 29%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 17.514177400000335, "tool_calls": 1, "tool_rtt_sum_s": 0.12435950000144658, "non_sandbox_items": {} }
+[71/90] C03_prime_fib vm r4 (5h 29%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 31.073395500003244, "tool_calls": 1, "tool_rtt_sum_s": 0.1358632999981637, "non_sandbox_items": {} }
+[72/90] A03_binary_trees vm r4 (5h 30%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 13.658439300001191, "tool_calls": 1, "tool_rtt_sum_s": 0.8343172000022605, "non_sandbox_items": {} }
+[73/90] A01_primes container r5 (5h 30%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 11.047869599999103, "tool_calls": 1, "tool_rtt_sum_s": 0.19934809999904246, "non_sandbox_items": {} }
+[74/90] B01_groupby_sum container r5 (5h 30%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "south,196112.91", "correct": true, "agent_total_s": 11.338724199998978, "tool_calls": 1, "tool_rtt_sum_s": 0.13520440000138478, "non_sandbox_items": {} }
+[75/90] C03_prime_fib container r5 (5h 30%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 33.135779100000946, "tool_calls": 1, "tool_rtt_sum_s": 0.13520210000206134, "non_sandbox_items": {} }
+[76/90] A06_file_io vm r5 (5h 30%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 10.705927399998473, "tool_calls": 1, "tool_rtt_sum_s": 0.3098632999972324, "non_sandbox_items": {} }
+[77/90] A03_binary_trees container r5 (5h 30%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 10.047578500001691, "tool_calls": 1, "tool_rtt_sum_s": 0.8357426000002306, "non_sandbox_items": {} }
+[78/90] C05_fib4 vm r5 (5h 30%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 18.060216600002605, "tool_calls": 1, "tool_rtt_sum_s": 0.15200980000008713, "non_sandbox_items": {} }
+[79/90] B05_join vm r5 (5h 31%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "TW,254.86", "correct": true, "agent_total_s": 14.554490099999384, "tool_calls": 1, "tool_rtt_sum_s": 0.2666607999999542, "non_sandbox_items": {} }
+[80/90] C05_fib4 container r5 (5h 31%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": null, "correct": true, "agent_total_s": 17.59179849999782, "tool_calls": 1, "tool_rtt_sum_s": 0.1924101000004157, "non_sandbox_items": {} }
+[81/90] B05_join container r5 (5h 31%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "TW,254.86", "correct": true, "agent_total_s": 13.527795000001788, "tool_calls": 1, "tool_rtt_sum_s": 0.13638450000144076, "non_sandbox_items": {} }
+[82/90] B06_missing_trend vm r5 (5h 31%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "2025-12,86", "correct": true, "agent_total_s": 13.056661400001758, "tool_calls": 1, "tool_rtt_sum_s": 0.12579220000043279, "non_sandbox_items": {} }
+[83/90] C04_separate_paren_groups container r5 (5h 31%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 18.695350300000428, "tool_calls": 1, "tool_rtt_sum_s": 0.1366033000012976, "non_sandbox_items": {} }
+[84/90] B06_missing_trend container r5 (5h 31%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "2025-12,86", "correct": true, "agent_total_s": 13.078578700002254, "tool_calls": 1, "tool_rtt_sum_s": 0.13614769999912824, "non_sandbox_items": {} }
+[85/90] A01_primes vm r5 (5h 31%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 9.56247479999729, "tool_calls": 1, "tool_rtt_sum_s": 0.1970642999986012, "non_sandbox_items": {} }
+[86/90] A03_binary_trees vm r5 (5h 31%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 10.956653199998982, "tool_calls": 1, "tool_rtt_sum_s": 0.8258387999994738, "non_sandbox_items": {} }
+[87/90] B01_groupby_sum vm r5 (5h 31%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "south,196112.91", "correct": true, "agent_total_s": 11.042044699999678, "tool_calls": 1, "tool_rtt_sum_s": 0.11414979999972275, "non_sandbox_items": {} }
+[88/90] A06_file_io container r5 (5h 32%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "valid=true", "correct": true, "agent_total_s": 10.498652400001447, "tool_calls": 1, "tool_rtt_sum_s": 0.3598788000017521, "non_sandbox_items": {} }
+[89/90] C04_separate_paren_groups vm r5 (5h 32%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 17.37431529999958, "tool_calls": 1, "tool_rtt_sum_s": 0.1281667999974161, "non_sandbox_items": {} }
+[90/90] C03_prime_fib vm r5 (5h 32%, week 41%)
+   "valid_run": true, "exit_code": 0, "answer": "saved", "correct": true, "agent_total_s": 49.75553360000049, "tool_calls": 2, "tool_rtt_sum_s": 0.2630199999985052, "non_sandbox_items": {} }
+DONE 90 runs; final usage 5h 32%, week 41%

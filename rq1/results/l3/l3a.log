@@ -1,0 +1,134 @@
+﻿round 0 container x1: ready 3.22s
+round 0 vm x1: ready 10.65s
+round 0 vm x2: ready 13.27s, 13.00s
+round 0 container x4: ready 3.77s, 3.88s, 3.81s, 3.88s
+round 0 container x2: ready 3.33s, 3.29s
+round 0 vm x4: ready 17.62s, 17.38s, 17.45s, 17.31s
+round 1 container x4: ready 3.59s, 3.57s, 3.59s, 3.59s
+round 1 vm x2: ready 13.67s, 13.66s
+round 1 container x1: ready 3.24s
+round 1 container x2: ready 3.29s, 3.29s
+round 1 vm x4: ready 18.98s, 19.27s, 19.01s, 19.12s
+round 1 vm x1: ready 11.03s
+round 2 container x2: ready 3.29s, 3.28s
+round 2 vm x2: ready 14.36s, 14.68s
+round 2 vm x4: ready 21.70s, 20.77s, 20.66s, 20.90s
+round 2 container x1: ready 3.22s
+round 2 vm x1: ready 11.49s
+round 2 container x4: ready 3.44s, 3.43s, 3.43s, 3.46s
+round 3 container x4: ready 3.37s, 3.37s, 3.37s, 3.39s
+round 3 vm x2: ready 15.11s, 15.23s
+round 3 vm x4: ready 20.96s, 20.69s, 20.95s, 20.67s
+round 3 container x1: ready 3.27s
+round 3 vm x1: ready 12.60s
+round 3 container x2: ready 3.28s, 3.29s
+round 4 vm x1: ready 11.89s
+round 4 vm x4: ready 23.46s, 22.88s, 22.91s, 23.41s
+round 4 container x2: ready 3.23s, 3.25s
+round 4 container x1: ready 3.23s
+round 4 container x4: ready 3.79s, 3.80s, 3.78s, 3.78s
+round 4 vm x2: ready 16.40s, 16.36s
+round 5 vm x4: ready 26.95s, 27.12s, 27.03s, 27.19s
+round 5 container x1: ready 3.24s
+round 5 vm x2: ready 17.12s, 17.06s
+round 5 container x4: ready 3.43s, 3.41s, 3.43s, 3.44s
+round 5 vm x1: ready 12.95s
+round 5 container x2: ready 3.27s, 3.31s
+round 6 vm x1: ready 13.01s
+round 6 vm x2: ready 17.85s, 17.84s
+round 6 container x1: ready 3.33s
+round 6 vm x4: ready 26.88s, 26.86s, 26.74s, 26.92s
+round 6 container x2: ready 3.37s, 3.37s
+round 6 container x4: ready 3.47s, 3.49s, 3.59s, 3.57s
+round 7 container x2: ready 3.34s, 3.34s
+round 7 vm x2: ready 17.53s, 17.43s
+round 7 container x1: ready 3.28s
+round 7 vm x1: ready 12.94s
+round 7 container x4: ready 3.56s, 3.50s, 3.53s, 3.53s
+round 7 vm x4: ready 25.98s, 25.93s, 25.86s, 25.94s
+round 8 vm x1: ready 13.38s
+round 8 vm x2: ready 17.34s, 17.43s
+round 8 container x4: ready 3.59s, 3.64s, 3.52s, 3.67s
+round 8 container x2: ready 3.25s, 3.26s
+round 8 vm x4: ready 29.40s, 29.67s, 29.33s, 29.35s
+round 8 container x1: ready 3.22s
+round 9 container x2: ready 3.33s, 3.32s
+round 9 container x4: ready 3.51s, 3.54s, 3.55s, 3.54s
+round 9 container x1: ready 3.17s
+round 9 vm x1: ready 13.17s
+round 9 vm x4: ready 27.16s, 27.22s, 27.44s, 27.27s
+round 9 vm x2: ready 18.18s, 18.24s
+round 10 vm x1: ready 12.53s
+round 10 container x4: ready 3.53s, 3.55s, 3.55s, 3.55s
+round 10 container x2: ready 3.36s, 3.43s
+round 10 vm x4: ready 25.47s, 25.75s, 25.45s, 25.56s
+round 10 container x1: ready 3.24s
+round 10 vm x2: ready 15.17s, 15.17s
+round 11 vm x1: ready 12.84s
+round 11 container x2: ready 3.36s, 3.34s
+round 11 container x1: ready 3.22s
+round 11 container x4: ready 3.51s, 3.48s, 3.48s, 3.48s
+round 11 vm x4: ready 25.35s, 25.37s, 25.45s, 25.67s
+round 11 vm x2: ready 16.36s, 16.10s
+round 12 container x4: ready 3.49s, 3.48s, 3.50s, 3.50s
+round 12 container x1: ready 3.15s
+round 12 vm x2: ready 16.18s, 16.58s
+round 12 vm x1: ready 12.81s
+round 12 vm x4: ready 31.07s, 31.14s, 31.20s, 31.02s
+round 12 container x2: ready 3.33s, 3.31s
+round 13 container x2: ready 3.29s, 3.29s
+round 13 vm x1: ready 14.07s
+round 13 vm x2: ready 22.07s, 22.43s
+round 13 container x1: ready 3.29s
+round 13 container x4: ready 3.49s, 3.41s, 3.44s, 3.44s
+round 13 vm x4: ready 32.82s, 32.82s, 32.75s, 32.82s
+round 14 container x4: ready 3.55s, 3.54s, 3.58s, 3.55s
+round 14 container x1: ready 3.25s
+round 14 vm x1: ready 15.14s
+round 14 vm x4: ready 32.26s, 32.28s, 32.32s, 32.40s
+round 14 container x2: ready 3.30s, 3.26s
+round 14 vm x2: ready 19.68s, 19.80s
+round 15 vm x2: ready 19.88s, 19.82s
+round 15 vm x1: ready 13.94s
+round 15 container x4: ready 3.55s, 3.54s, 3.55s, 3.56s
+round 15 vm x4: ready 29.47s, 29.06s, 29.00s, 29.01s
+round 15 container x2: ready 3.30s, 3.28s
+round 15 container x1: ready 3.21s
+round 16 vm x2: ready 18.69s, 18.73s
+round 16 container x2: ready 3.29s, 3.28s
+round 16 container x1: ready 3.49s
+round 16 vm x4: ready 35.18s, 35.26s, 35.21s, 35.10s
+round 16 vm x1: ready 14.51s
+round 16 container x4: ready 3.61s, 3.54s, 3.46s, 3.58s
+round 17 vm x2: ready 26.17s, 26.15s
+round 17 container x4: ready 4.05s, 3.93s, 3.93s, 3.96s
+round 17 vm x4: ready 35.17s, 35.03s, 35.01s, 35.01s
+round 17 container x2: ready 3.29s, 3.29s
+round 17 vm x1: ready 14.89s
+round 17 container x1: ready 3.33s
+round 18 vm x2: ready 20.08s, 20.10s
+round 18 vm x1: ready 13.79s
+round 18 container x4: ready 3.52s, 3.53s, 3.54s, 3.54s
+round 18 vm x4: ready 34.22s, 34.25s, 34.93s, 34.13s
+round 18 container x2: ready 3.59s, 3.60s
+round 18 container x1: ready 3.28s
+round 19 vm x1: ready 14.26s
+round 19 container x4: ready 3.76s, 3.79s, 3.78s, 3.76s
+round 19 container x2: ready 3.46s, 3.46s
+round 19 container x1: ready 3.27s
+round 19 vm x4: ready 31.02s, 31.95s, 31.10s, 31.07s
+round 19 vm x2: ready 18.37s, 18.35s
+round 20 container x1: ready 3.39s
+round 20 vm x1: ready 14.11s
+round 20 container x4: ready 3.92s, 3.94s, 3.96s, 3.99s
+round 20 container x2: ready 3.56s, 3.55s
+round 20 vm x4: ready 32.67s, 31.65s, 31.81s, 31.66s
+round 20 vm x2: ready 20.93s, 20.90s
+wrote /mnt/c/Users/User/Desktop/virtual/results/l3/l3a/l3a-golden-20261215T233815.csv | leftover l3 instances: []
+round 1 vm x1: ready 12.05s
+round 1 container x1: ready 2.90s
+round 2 container x1: ready 4.04s
+round 2 vm x1: ready 12.83s
+round 3 vm x1: ready 12.49s
+round 3 container x1: ready 3.76s
+wrote /mnt/c/Users/User/Desktop/virtual/results/l3/l3a/l3a-base-20261216T002700.csv | leftover l3 instances: []

@@ -1,0 +1,10 @@
+{
+  "id": "A05_csv_analysis",
+  "group": "A",
+  "category": "csv_analysis",
+  "prompt": "Run the predefined workload \"csv_analysis\" in the sandbox exactly once and report whether its result is valid. Answer `valid=true` or `valid=false`.",
+  "grader": {
+    "type": "workload_valid",
+    "workload": "csv_analysis"
+  }
+}

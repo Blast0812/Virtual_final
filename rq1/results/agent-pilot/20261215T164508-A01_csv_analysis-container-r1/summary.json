@@ -1,0 +1,39 @@
+{
+  "run_id": "20261215T164508-A01_csv_analysis-container-r1",
+  "task_id": "A01_csv_analysis",
+  "group": "A",
+  "runtime": "container",
+  "repeat": 1,
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "started_utc": "2026-12-15T08:45:08.984766+00:00",
+  "exit_code": 0,
+  "answer": "`valid` = `true`, `result.top_month` = `\"8\"`",
+  "reference": null,
+  "correct": true,
+  "prep_s": 0.13468859999920824,
+  "agent_total_s": 11.10423770000125,
+  "tool_calls": 1,
+  "tool_rtt_sum_s": 0.7180776000004698,
+  "guest_exec_sum_s": 0.6329970869999926,
+  "non_tool_s": 10.38616010000078,
+  "usage": {
+    "input_tokens": 31016,
+    "cached_input_tokens": 28984,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 99,
+    "reasoning_output_tokens": 0
+  },
+  "event_types": {
+    "thread.started": 1,
+    "turn.started": 1,
+    "item.completed": 3,
+    "item.started": 1,
+    "turn.completed": 1
+  },
+  "item_types": {
+    "agent_message": 2,
+    "mcp_tool_call": 1
+  },
+  "non_sandbox_items": {}
+}

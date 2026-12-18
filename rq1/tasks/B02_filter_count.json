@@ -1,0 +1,11 @@
+{
+  "id": "B02_filter_count",
+  "group": "B",
+  "category": "filtering and counting",
+  "setup_code": "import csv, random\nrng = random.Random(202)\nwith open('tickets.csv', 'w', newline='') as f:\n    w = csv.writer(f)\n    w.writerow(['ticket_id', 'priority', 'status', 'hours_open'])\n    for i in range(8000):\n        w.writerow([i, rng.choice(['low', 'medium', 'high', 'urgent']), rng.choice(['open', 'closed', 'pending']),\n                    rng.randint(1, 400)])\n",
+  "prompt": "The file /workspace/tickets.csv has columns ticket_id, priority, status, hours_open. How many tickets have priority 'high' or 'urgent', status 'open', and hours_open greater than 72? Answer with just the integer.",
+  "grader": {
+    "type": "exact_python",
+    "reference_code": "import csv\nprint(sum(1 for r in csv.DictReader(open('tickets.csv'))\n          if r['priority'] in ('high', 'urgent') and r['status'] == 'open' and int(r['hours_open']) > 72))\n"
+  }
+}

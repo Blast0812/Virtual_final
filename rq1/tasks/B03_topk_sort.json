@@ -1,0 +1,11 @@
+{
+  "id": "B03_topk_sort",
+  "group": "B",
+  "category": "sorting and top-k",
+  "setup_code": "import csv, random\nrng = random.Random(303)\nwith open('sales.csv', 'w', newline='') as f:\n    w = csv.writer(f)\n    w.writerow(['sale_id', 'product_id', 'quantity'])\n    for i in range(10000):\n        w.writerow([i, 'P%03d' % rng.randint(1, 120), rng.randint(1, 9)])\n",
+  "prompt": "The file /workspace/sales.csv has columns sale_id, product_id, quantity. List the 3 product_ids with the highest total quantity, highest first, breaking ties by the smaller product_id. Answer as a comma-separated list like `P001,P002,P003`.",
+  "grader": {
+    "type": "exact_python",
+    "reference_code": "import csv\nt = {}\nfor r in csv.DictReader(open('sales.csv')):\n    t[r['product_id']] = t.get(r['product_id'], 0) + int(r['quantity'])\nprint(','.join(sorted(t, key=lambda k: (-t[k], k))[:3]))\n"
+  }
+}

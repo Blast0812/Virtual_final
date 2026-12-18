@@ -1,0 +1,10 @@
+{
+  "id": "A06_file_io",
+  "group": "A",
+  "category": "file_io",
+  "prompt": "Run the predefined workload \"file_io\" in the sandbox exactly once and report whether its result is valid. Answer `valid=true` or `valid=false`.",
+  "grader": {
+    "type": "workload_valid",
+    "workload": "file_io"
+  }
+}

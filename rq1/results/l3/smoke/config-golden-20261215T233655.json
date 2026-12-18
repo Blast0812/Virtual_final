@@ -1,0 +1,21 @@
+{
+ "rounds": 1,
+ "warmup": 0,
+ "levels": "1,2",
+ "runtimes": "container,vm",
+ "variant": "golden",
+ "seed": 2031,
+ "out": "/mnt/c/Users/User/Desktop/virtual/results/l3/smoke",
+ "stamp": "20261215T233655",
+ "settle_s": 10,
+ "golden": {
+  "container": "l3-golden-container",
+  "vm": "l3-golden-vm"
+ },
+ "base": {
+  "container": "39a353ac5c84",
+  "vm": "5b79e51553ec"
+ },
+ "kernel": "6.18.58.1-microsoft-standard-WSL2",
+ "incus": "Client version: 6.0.0\nServer version: 6.0.0"
+}

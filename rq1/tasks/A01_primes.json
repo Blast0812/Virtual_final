@@ -1,0 +1,10 @@
+{
+  "id": "A01_primes",
+  "group": "A",
+  "category": "primes",
+  "prompt": "Run the predefined workload \"primes\" in the sandbox exactly once and report whether its result is valid. Answer `valid=true` or `valid=false`.",
+  "grader": {
+    "type": "workload_valid",
+    "workload": "primes"
+  }
+}

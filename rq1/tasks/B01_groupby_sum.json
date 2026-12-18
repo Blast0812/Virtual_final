@@ -1,0 +1,11 @@
+{
+  "id": "B01_groupby_sum",
+  "group": "B",
+  "category": "group-by aggregation",
+  "setup_code": "import csv, random\nrng = random.Random(101)\nwith open('orders.csv', 'w', newline='') as f:\n    w = csv.writer(f)\n    w.writerow(['order_id', 'region', 'amount'])\n    for i in range(5000):\n        w.writerow([i, rng.choice(['north', 'south', 'east', 'west']), '%.2f' % rng.uniform(5, 300)])\n",
+  "prompt": "The file /workspace/orders.csv has columns order_id, region, amount. Which region has the largest total amount, and what is that total rounded to 2 decimals? Answer as `region,total`.",
+  "grader": {
+    "type": "exact_python",
+    "reference_code": "import csv\nt = {}\nfor r in csv.DictReader(open('orders.csv')):\n    t[r['region']] = t.get(r['region'], 0.0) + float(r['amount'])\nk = max(t, key=t.get)\nprint(f'{k},{t[k]:.2f}')\n"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "run_id": "20261215T183932-B01_groupby_sum-container-r5",
+  "task_id": "B01_groupby_sum",
+  "group": "B",
+  "runtime": "container",
+  "repeat": 5,
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "service_tier": "default",
+  "codex_version": "codex-cli 0.177.4",
+  "started_utc": "2026-12-15T10:39:32.951108+00:00",
+  "exit_code": 0,
+  "answer": "south,196112.91",
+  "reference": "south,196112.91",
+  "correct": true,
+  "grade_detail": null,
+  "prep_s": 0.49182049999944866,
+  "agent_total_s": 11.338724199998978,
+  "tool_calls": 1,
+  "tool_rtt_sum_s": 0.13520440000138478,
+  "guest_exec_sum_s": 0.01433802400060813,
+  "non_tool_s": 11.203519799997594,
+  "usage": {
+    "input_tokens": 30984,
+    "cached_input_tokens": 30284,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 177,
+    "reasoning_output_tokens": 0
+  },
+  "event_types": {
+    "thread.started": 1,
+    "turn.started": 1,
+    "item.completed": 3,
+    "item.started": 1,
+    "turn.completed": 1
+  },
+  "item_types": {
+    "agent_message": 2,
+    "mcp_tool_call": 1
+  },
+  "non_sandbox_items": {},
+  "failed_tool_calls": 0,
+  "valid_run": true
+}

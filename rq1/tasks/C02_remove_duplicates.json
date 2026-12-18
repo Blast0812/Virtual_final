@@ -1,0 +1,12 @@
+{
+  "id": "C02_remove_duplicates",
+  "group": "C",
+  "category": "list processing",
+  "source": "HumanEval/26",
+  "prompt": "Complete the following Python function. Test your implementation in the sandbox, then save the complete final code (imports + function) to /workspace/solution.py. Answer `saved` when done.\n\nfrom typing import List\n\n\ndef remove_duplicates(numbers: List[int]) -> List[int]:\n    \"\"\" From a list of integers, remove all elements that occur more than once.\n    Keep order of elements left the same as in the input.\n    >>> remove_duplicates([1, 2, 3, 2, 4])\n    [1, 3, 4]\n    \"\"\"\n",
+  "grader": {
+    "type": "humaneval",
+    "entry_point": "remove_duplicates",
+    "test_code": "\n\nMETADATA = {\n    'author': 'jt',\n    'dataset': 'test'\n}\n\n\ndef check(candidate):\n    assert candidate([]) == []\n    assert candidate([1, 2, 3, 4]) == [1, 2, 3, 4]\n    assert candidate([1, 2, 3, 2, 4, 3, 5]) == [1, 4, 5]\n"
+  }
+}

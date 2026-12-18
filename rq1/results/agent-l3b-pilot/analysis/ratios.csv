@@ -1,0 +1,4 @@
+task_id,metric,container_median,vm_median,vm_minus_container_s,vm_over_container,ci_low,ci_high,mannwhitney_p
+ALL,agent_total_s,27.0406,32.6808,5.6402,1.2086,1.2086,1.2086,1.0
+ALL,lifecycle_s,4.5277,16.2019,11.6742,3.5784,3.5784,3.5784,1.0
+ALL,llm_codex_s,22.1457,16.1878,-5.958,0.731,0.731,0.731,1.0

@@ -1,0 +1,37 @@
+{
+ "runs": 180,
+ "valid_runs": 180,
+ "invalid_runs": [],
+ "correct_of_valid": 173,
+ "format_miss": 7,
+ "llm_service_errors": 0,
+ "tool_calls": 226,
+ "per_call_overhead_median_ci": {
+  "container": [
+   0.1073673395003425,
+   0.10292384443580431,
+   0.11167014458644643
+  ],
+  "vm": [
+   0.10987668100051451,
+   0.10846260450102818,
+   0.11549601700016865
+  ]
+ },
+ "sandbox_share_pct_median": {
+  "container": 1.0,
+  "vm": 1.01
+ },
+ "agent_total_median": {
+  "container": 14.56,
+  "vm": 14.89
+ },
+ "usage": {
+  "reads": 181,
+  "weekly_start": 41,
+  "weekly_end": 46,
+  "five_hour_points_used": 29,
+  "five_hour_resets": 1,
+  "minutes": 62.6
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "runs": 30,
+ "valid": 30,
+ "correct_of_valid": 30,
+ "invalid_runs": [],
+ "refused_calls": 0,
+ "leftovers": 0,
+ "extra_sandboxes": 0,
+ "usage": {
+  "reads": 31,
+  "weekly_start": 46,
+  "weekly_end": 47,
+  "five_hour_points_used": 7,
+  "five_hour_resets": 0,
+  "minutes": 15.6
+ }
+}
+                           n  correct  total  create  start  stop  delete  lifecycle  work_tools  harness  llm_codex  lifecycle_share_pct  tool_calls  refused  l2_total  added_vs_l2
+task_id         runtime                                                                                                                                                              
+A01_primes      container  5        5  17.92    2.69   0.76  0.88    0.21       4.54        0.25     0.00      12.94                25.51         5.0        0     10.42         7.51
+                vm         5        5  29.94    9.25   7.03  0.50    0.08      16.86        0.20     0.00      14.23                53.05         5.0        0     10.93        19.01
+B01_groupby_sum container  5        5  20.72    2.69   0.72  0.84    0.21       4.45        0.16     0.22      15.82                21.45         5.0        0     13.11         7.61
+                vm         5        5  33.54    8.70   7.06  0.52    0.08      16.27        0.14     0.14      15.82                50.10         5.0        0     12.73        20.81
+C05_fib4        container  5        5  29.22    2.68   0.73  0.94    0.23       4.56        0.32     0.16      23.93                15.94         5.0        0     20.11         9.11
+                vm         5        5  39.92    9.45   7.05  0.52    0.08      16.74        0.32     0.12      22.89                41.51         5.0        0     18.32        21.59
+        task_id        metric  container_median  vm_median  vm_minus_container_s  vm_over_container  ci_low  ci_high  mannwhitney_p
+     A01_primes agent_total_s            17.924     29.944                12.020              1.671   1.414    1.929          0.008
+     A01_primes   lifecycle_s             4.540     16.862                12.322              3.714   2.510    3.877          0.008
+     A01_primes   llm_codex_s            12.936     14.229                 1.293              1.100   0.808    1.452          0.548
+B01_groupby_sum agent_total_s            20.721     33.544                12.823              1.619   1.463    1.725          0.008
+B01_groupby_sum   lifecycle_s             4.453     16.273                11.820              3.655   3.480    3.977          0.008
+B01_groupby_sum   llm_codex_s            15.818     15.821                 0.003              1.000   0.913    1.175          0.548
+       C05_fib4 agent_total_s            29.224     39.916                10.692              1.366   1.097    1.977          0.008
+       C05_fib4   lifecycle_s             4.562     16.736                12.173              3.668   3.270    3.852          0.008
+       C05_fib4   llm_codex_s            23.934     22.895                -1.039              0.957   0.705    1.529          0.841
+            ALL agent_total_s            21.174     33.811                12.636              1.597   1.285    1.900          0.000
+            ALL   lifecycle_s             4.543     16.736                12.192              3.684   3.521    3.825          0.000
+            ALL   llm_codex_s            16.454     16.977                 0.523              1.032   0.774    1.382          0.648

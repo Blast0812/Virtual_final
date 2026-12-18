@@ -1,0 +1,7 @@
+{"t_s": 0.49725089999992633, "event": {"type": "thread.started", "thread_id": "01a278e0-18ee-7a52-a27b-5e506b4ef8da"}}
+{"t_s": 2.088188600000649, "event": {"type": "turn.started"}}
+{"t_s": 5.517454500000895, "event": {"type": "item.completed", "item": {"id": "item_0", "type": "agent_message", "text": "I’ll run `csv_analysis` in the sandbox and read the two requested fields.", "phase": "commentary"}}}
+{"t_s": 8.417158400001426, "event": {"type": "item.started", "item": {"id": "item_1", "type": "mcp_tool_call", "server": "sandbox", "tool": "run_workload", "arguments": {"name": "csv_analysis"}, "result": null, "error": null, "status": "in_progress"}}}
+{"t_s": 8.421202500001527, "event": {"type": "item.completed", "item": {"id": "item_1", "type": "mcp_tool_call", "server": "sandbox", "tool": "run_workload", "arguments": {"name": "csv_analysis"}, "result": null, "error": {"message": "MCP tool call requires approval, but approval policy is never"}, "status": "failed"}}}
+{"t_s": 10.704847000000882, "event": {"type": "item.completed", "item": {"id": "item_2", "type": "agent_message", "text": "FINAL_ANSWER: `valid` and `result.top_month` are unavailable. The sandbox call required approval, but the session’s approval policy prevented it from running.", "phase": "final_answer"}}}
+{"t_s": 10.70691700000134, "event": {"type": "turn.completed", "usage": {"input_tokens": 30669, "cached_input_tokens": 28895, "cache_write_input_tokens": 0, "output_tokens": 121, "reasoning_output_tokens": 0}}}

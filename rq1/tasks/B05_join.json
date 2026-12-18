@@ -1,0 +1,11 @@
+{
+  "id": "B05_join",
+  "group": "B",
+  "category": "joining two tables",
+  "setup_code": "import csv, random\nrng = random.Random(505)\ncountries = ['TW', 'JP', 'US', 'DE', 'FR', 'BR']\nwith open('customers.csv', 'w', newline='') as f:\n    w = csv.writer(f)\n    w.writerow(['customer_id', 'country'])\n    for c in range(600):\n        w.writerow(['C%04d' % c, rng.choice(countries)])\nwith open('orders.csv', 'w', newline='') as f:\n    w = csv.writer(f)\n    w.writerow(['order_id', 'customer_id', 'amount'])\n    for i in range(7000):\n        w.writerow([i, 'C%04d' % rng.randrange(600), '%.2f' % rng.uniform(10, 500)])\n",
+  "prompt": "/workspace/customers.csv has columns customer_id, country and /workspace/orders.csv has columns order_id, customer_id, amount. Joining orders to customers, which country has the highest average order amount, and what is that average rounded to 2 decimals? Answer as `country,average`.",
+  "grader": {
+    "type": "exact_python",
+    "reference_code": "import csv\ncountry = {r['customer_id']: r['country'] for r in csv.DictReader(open('customers.csv'))}\ns, n = {}, {}\nfor r in csv.DictReader(open('orders.csv')):\n    c = country[r['customer_id']]\n    s[c] = s.get(c, 0.0) + float(r['amount']); n[c] = n.get(c, 0) + 1\nk = max(s, key=lambda c: s[c] / n[c])\nprint(f'{k},{s[k] / n[k]:.2f}')\n"
+  }
+}

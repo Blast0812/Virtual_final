@@ -1,0 +1,17 @@
+{
+ "runs": 2,
+ "valid": 2,
+ "correct_of_valid": 2,
+ "invalid_runs": [],
+ "refused_calls": 0,
+ "leftovers": 0,
+ "extra_sandboxes": 0,
+ "usage": {
+  "reads": 2,
+  "weekly_start": 0,
+  "weekly_end": 0,
+  "five_hour_points_used": 1,
+  "five_hour_resets": 0,
+  "minutes": 1.0
+ }
+}
